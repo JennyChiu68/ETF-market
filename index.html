@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>金十 ETF 市场服务工作台</title>
+    <link rel="stylesheet" href="./styles.css?v=mobile-etf-67" />
+  </head>
+  <body>
+    <div class="page-shell" id="top">
+      <main class="workspace">
+        <section class="content-column">
+          <section class="entitlement-panel app-panel" id="entitlements">
+            <div class="entitlement-head app-head">
+              <div class="phone-status" aria-label="手机状态栏">
+                <strong>13:12</strong>
+                <span class="status-icons">5G 47</span>
+              </div>
+              <div class="app-channel-row">
+                <button class="profile-badge" type="button" aria-label="消息">10</button>
+                <nav class="market-tabs" aria-label="金十数据频道">
+                  <button type="button">首页</button>
+                  <button type="button">黄金</button>
+                  <button type="button">期货</button>
+                  <button type="button">A股</button>
+                  <button class="active" type="button">ETF</button>
+                </nav>
+                <button class="search-button" type="button" aria-label="搜索"></button>
+              </div>
+            </div>
+
+            <div class="feature-workbench">
+              <aside class="feature-sidebar" id="featureSidebar" aria-label="ETF功能分类"></aside>
+              <div class="feature-content" id="featureContent" aria-live="polite"></div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+    <nav class="app-bottom-nav" aria-label="金十数据底部导航">
+      <button class="active" type="button"><span></span>快讯</button>
+      <button type="button"><span></span>头条</button>
+      <button type="button"><span></span>工具</button>
+      <button type="button"><span></span>行情</button>
+      <button type="button"><span></span>日历</button>
+    </nav>
+
+    <script src="./data/etf-snapshot.inline.js?v=mobile-etf-67"></script>
+    <script src="./script.js?v=mobile-etf-67"></script>
+  </body>
+</html>
